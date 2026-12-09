@@ -15,9 +15,9 @@ The agent never sees the failure labels. They are used only to score the results
 
 ## Sample run
 
-A run in offline mode (same tools, template handoff, no language model), showing the shift handoff and the approval prompt for each proposed work order:
+A run with Claude (claude-opus-5-5). The agent calls its tools, proposes five work orders, writes the shift handoff in about 25 seconds, and then a person approves each work order. Note that it flagged its own weakest diagnosis (machine 2493) as uncertain and set it to "inspect first" at medium priority. That machine turned out to be the run's one false alarm.
 
-![Offline shift run with the approval prompt](docs/offline-run.png)
+![Claude shift run with tool calls, handoff and approval prompts](docs/claude-run.png)
 
 ## Results
 
