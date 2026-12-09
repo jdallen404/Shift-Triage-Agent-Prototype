@@ -1,0 +1,6 @@
+machine_id,failure_mode,action,priority,status
+1336,OSF,Reduce load or replace the worn tool before the next run.,high,approved
+4719,HDF,Inspect cooling and airflow; check the air-to-process temperature gap.,high,approved
+9831,OSF,Reduce load or replace the worn tool before the next run.,high,approved
+4428,HDF,Inspect cooling and airflow; check the air-to-process temperature gap.,high,approved
+2493,TWF,Replace the cutting tool and check the wear log.,medium,approved

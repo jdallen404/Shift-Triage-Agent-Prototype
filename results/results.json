@@ -1,0 +1,59 @@
+{
+  "detection": {
+    "test_machines": 2000,
+    "real_failures": 68,
+    "flagged": 64,
+    "caught": 59,
+    "missed": 9,
+    "false_alarms": 5,
+    "recall": 0.868,
+    "precision": 0.922,
+    "roc_auc": 0.982,
+    "threshold": 0.58
+  },
+  "detection_raw_readings_only": {
+    "test_machines": 2000,
+    "real_failures": 68,
+    "flagged": 102,
+    "caught": 55,
+    "missed": 13,
+    "false_alarms": 47,
+    "recall": 0.809,
+    "precision": 0.539,
+    "roc_auc": 0.981,
+    "threshold": 0.07
+  },
+  "diagnosis": {
+    "failures_with_known_mode": 67,
+    "top_mode_accuracy": 1.0,
+    "by_mode": {
+      "TWF": {
+        "cases": 7,
+        "named_correctly": 7
+      },
+      "HDF": {
+        "cases": 26,
+        "named_correctly": 26
+      },
+      "PWF": {
+        "cases": 15,
+        "named_correctly": 15
+      },
+      "OSF": {
+        "cases": 20,
+        "named_correctly": 20
+      }
+    }
+  },
+  "agent_run": {
+    "mode": "offline",
+    "shift_size": 50,
+    "known_failures_on_shift": 5,
+    "proposed": 5,
+    "proposed_on_real_failures": 4,
+    "failures_with_work_order": 4,
+    "approved": 5,
+    "dismissed": 0,
+    "seconds": 0.0
+  }
+}

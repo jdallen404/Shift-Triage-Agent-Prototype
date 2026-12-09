@@ -1,0 +1,11 @@
+{
+  "mode": "offline",
+  "shift_size": 50,
+  "known_failures_on_shift": 5,
+  "proposed": 5,
+  "proposed_on_real_failures": 4,
+  "failures_with_work_order": 4,
+  "approved": 5,
+  "dismissed": 0,
+  "seconds": 0.0
+}
