@@ -13,6 +13,12 @@ This is a learning prototype, not a production system.
 
 The agent never sees the failure labels. They are used only to score the results afterward.
 
+## Sample run
+
+A run in offline mode (same tools, template handoff, no language model), showing the shift handoff and the approval prompt for each proposed work order:
+
+![Offline shift run with the approval prompt](docs/offline-run.png)
+
 ## Results
 
 Held-out test set of 2,000 machines the models never saw in training:
