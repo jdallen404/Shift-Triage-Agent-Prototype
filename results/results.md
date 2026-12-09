@@ -23,4 +23,4 @@ Held-out test set: 2,000 machines the models never saw in training. Synthetic pu
 - Shift: 50 machines, 5 known failures (enriched; see README).
 - Work orders proposed: 5; on machines that really failed: 4.
 - Real failures on the shift that got a work order: 4 of 5.
-- Handoff written in 0 seconds (offline mode).
+- Handoff written in 25 seconds (claude-opus-5-5 mode).
